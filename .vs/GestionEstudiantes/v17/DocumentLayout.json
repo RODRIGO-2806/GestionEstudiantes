@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\validators\\estudiantevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\validators\\estudiantevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\validators\\regexpatterns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\validators\\regexpatterns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\repositories\\iestudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\repositories\\iestudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\repositories\\estudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\repositories\\estudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\validators\\ivalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\validators\\ivalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\validators\\validationerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\validators\\validationerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\validators\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\validators\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\exceptions\\infrastructureexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\exceptions\\infrastructureexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\infrastructure\\jsonfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\infrastructure\\jsonfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\services\\estudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\services\\estudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|c:\\users\\rodrigo\\documents\\incos\\segundo a\u00F1o\\programacion ii\\gestionestudiantes\\gestionestudiantes\\gestionestudiantes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4EAEB36-D7FA-403D-973D-3A623E55F0DE}|GestionEstudiantes\\GestionEstudiantes.csproj|solutionrelative:gestionestudiantes\\gestionestudiantes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IValidator.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\IValidator.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Validators\\IValidator.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\IValidator.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Validators\\IValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:12:27.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidationError.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\ValidationError.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Validators\\ValidationError.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\ValidationError.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Validators\\ValidationError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:13:57.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegexPatterns.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\RegexPatterns.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Validators\\RegexPatterns.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\RegexPatterns.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Validators\\RegexPatterns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAjwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:16:07.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EstudianteValidator.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\EstudianteValidator.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Validators\\EstudianteValidator.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\EstudianteValidator.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Validators\\EstudianteValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:15:31.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationResult.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\ValidationResult.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Validators\\ValidationResult.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Validators\\ValidationResult.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Validators\\ValidationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:13:20.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EstudianteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Repositories\\EstudianteRepository.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Repositories\\EstudianteRepository.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Repositories\\EstudianteRepository.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Repositories\\EstudianteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:24:12.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEstudianteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Repositories\\IEstudianteRepository.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Repositories\\IEstudianteRepository.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Repositories\\IEstudianteRepository.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Repositories\\IEstudianteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:23:43.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Models\\Estudiante.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:07:04.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:32:48.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:33:59.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InfrastructureException.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\InfrastructureException.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Exceptions\\InfrastructureException.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\InfrastructureException.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Exceptions\\InfrastructureException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:34:47.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Exceptions\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Exceptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:33:23.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Extensions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Extensions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:31:46.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JsonFileService.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Infrastructure\\JsonFileService.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Infrastructure\\JsonFileService.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Infrastructure\\JsonFileService.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Infrastructure\\JsonFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:28:19.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EstudianteService.cs",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Services\\EstudianteService.cs",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\Services\\EstudianteService.cs",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\Services\\EstudianteService.cs",
+              "RelativeToolTip": "GestionEstudiantes\\Services\\EstudianteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:26:10.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GestionEstudiantes.csproj",
+              "DocumentMoniker": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\GestionEstudiantes.csproj",
+              "RelativeDocumentMoniker": "GestionEstudiantes\\GestionEstudiantes.csproj",
+              "ToolTip": "C:\\Users\\RODRIGO\\Documents\\INCOS\\SEGUNDO A\u00D1O\\PROGRAMACION II\\GestionEstudiantes\\GestionEstudiantes\\GestionEstudiantes.csproj",
+              "RelativeToolTip": "GestionEstudiantes\\GestionEstudiantes.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-22T00:11:10.668Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
